@@ -1,3 +1,5 @@
+
+
 ## Manga_to_Anime
 
 This is an ongoing project where we try to create a dataset for training a Neural net to generate anime frames which correspond to subsequent manga panels.
@@ -11,7 +13,7 @@ The following are the steps we went through:
 - Extract P-Frames for each episode.
 - Use of the Mangadex API to download each manga chapter.
 - For each manga page we used a modified version of this repo https://github.com/njean42/kumiko to extract each panel as an individual image and then crop out the text in the bubbles using the model from this paper https://arxiv.org/abs/1902.08137.
-- Then we used pretraind models to extract features from the frames and keep only the most significant frames by deleting the ones with similar enouph features.
+- Then we used pretrained models to extract features from the frames and keep only the most significant frames by deleting the ones with similar enouph features.
 
 - The next step is supposed to go through the last step's frames and look for the most similar panel for each frame at the corresponding chapter. After trying out a lot of pretrained models, we had no success on correlating the panels with the most similar frames.
 
